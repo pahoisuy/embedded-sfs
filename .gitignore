@@ -1,3 +1,5 @@
 test_sfs
 test_sfs_asan
 *.o
+systemc/sfs_sim
+systemc/*.vcd

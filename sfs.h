@@ -20,6 +20,10 @@
 #include <stdint.h>
 #include "blockdev.h"
 
+#ifdef __cplusplus
+extern "C" {
+#endif
+
 #define SFS_NAME_MAX   29     /* độ dài tên file tối đa */
 #define SFS_NDIRECT    10     /* số con trỏ block trực tiếp trong inode */
 #define SFS_MAX_OPEN   8      /* số file mở cùng lúc */
@@ -126,5 +130,9 @@ int     sfs_listdir(sfs_t *fs, const char *path, sfs_dir_cb cb, void *ctx);
 int     sfs_statfs(sfs_t *fs, uint32_t *free_blocks, uint32_t *free_inodes);
 
 const char *sfs_strerror(int err);
+
+#ifdef __cplusplus
+}
+#endif
 
 #endif

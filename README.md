@@ -1,4 +1,8 @@
-# SFS: Simple File System cho hệ nhúng (C11)
+# SFS: Simple File System cho hệ nhúng (C11 + mô hình SystemC)
+
+> **Mô hình SystemC** (Host ↔ FsController ↔ BlockDevice) nằm trong thư mục
+> [`systemc/`](systemc/README.md). Thư mục gốc là lõi file system viết bằng C,
+> được mô hình SystemC dùng lại.
 
 File system nhỏ, không dùng `malloc`, chạy trên bất kỳ thiết bị khối 512 byte nào.
 
